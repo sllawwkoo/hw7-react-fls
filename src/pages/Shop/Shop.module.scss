@@ -1,0 +1,22 @@
+.shop {
+	text-align: center;
+	padding-block: 60px;
+
+	.container {
+		max-width: 1230px;
+		margin: 0 auto;
+		padding-inline: 15px;
+	}
+
+	h1 {
+		font-size: 36px;
+		font-weight: 600;
+		margin-bottom: 20px;
+	}
+}
+.loader {
+	min-height: 81.4vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}

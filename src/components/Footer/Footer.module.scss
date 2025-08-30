@@ -1,0 +1,22 @@
+.footer {
+	background: #111;
+	color: #fff;
+	padding: 20px 0;
+	text-align: center;
+
+	.container {
+		max-width: 1230px;
+		margin: 0 auto;
+		padding: 0 15px;
+	}
+
+	p {
+		margin: 5px 0;
+		font-size: 14px;
+	}
+
+	.made {
+		color: #aaa;
+		font-size: 12px;
+	}
+}

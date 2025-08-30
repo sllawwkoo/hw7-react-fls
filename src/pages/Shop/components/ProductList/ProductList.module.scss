@@ -1,0 +1,10 @@
+.products {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); /* 20rem = 320px */
+	grid-auto-rows: 1fr;
+
+	@media (max-width: 360px) {
+		grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* 20rem = 320px */
+	}
+}
